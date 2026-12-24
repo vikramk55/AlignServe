@@ -584,16 +584,16 @@ The equations below use GitHub's fenced math syntax. Each equation is accompanie
 
 ### 6.1 Autoregressive language modeling
 
-For a prompt x and a completion y of T tokens, the model estimates a distribution by factoring the sequence into conditional token probabilities.
+For a prompt x and a completion y of T tokens, the model estimates a distribution by factoring the sequence into conditional token probabilities. The subscript 1:t-1 denotes the tokens preceding position t (an empty prefix when t = 1); the same convention applies to the preferred completion in section 6.3.
 
 ```math
-\pi_\theta(y\mid x)=\prod_{t=1}^{T}\pi_\theta(y_t\mid x,y_{<t})
+\pi_\theta(y\mid x)=\prod_{t=1}^{T}\pi_\theta(y_t\mid x,y_{1:t-1})
 ```
 
 The summed sequence log-probability is:
 
 ```math
-\ell_\theta(x,y)=\sum_{t=1}^{T}\log\pi_\theta(y_t\mid x,y_{<t})
+\ell_\theta(x,y)=\sum_{t=1}^{T}\log\pi_\theta(y_t\mid x,y_{1:t-1})
 ```
 
 The implementation in [model.py](alignserve/model.py) masks prompt and padding tokens when calculating completion log-probabilities. Training pairs use a maximum length of 96 tokens, retaining recent context and appending the end-of-sequence token. At inference, prompt tokens are limited to 256. These length limits make CPU experiments feasible but may discard relevant information.
@@ -640,7 +640,7 @@ SFT minimizes the negative log-likelihood of the preferred completion. Only comp
 
 ```math
 \mathcal{L}_{\mathrm{SFT}}=-\frac{1}{T_w}
-\sum_{t=1}^{T_w}\log\pi_\theta(y_{w,t}\mid x,y_{w,<t})
+\sum_{t=1}^{T_w}\log\pi_\theta(y_{w,t}\mid x,y_{w,1:t-1})
 ```
 
 T_w denotes the number of unmasked completion tokens. The implementation uses AdamW learning rate 0.0008, gradient clipping at norm 1.0, and saves the resulting SFT adapter as a fixed reference for later policy stages.
@@ -736,7 +736,7 @@ The differentiable surrogate loss uses detached advantages:
 
 ```math
 \mathcal{L}_{\mathrm{RL}}=-\frac{1}{N}\sum_{i=1}^{N}
-\operatorname{stopgrad}(A_i)\,\ell_\theta(x,y_i)
+\mathrm{stopgrad}(A_i)\,\ell_\theta(x,y_i)
 ```
 
 With N = 2, gamma = 0.02, a 16-token sample cap, AdamW learning rate 0.0002 and gradient clipping, the tiny experiment validates the update pipeline. A finite group-mean baseline changes the estimator's scale/bias; individual sampled log-ratios can be negative and are not exact nonnegative KL divergence values. No value model, PPO clipping or production-scale RLHF claim is made. See [posttrain.py](alignserve/posttrain.py).
@@ -753,14 +753,14 @@ m_i=\frac{\ell_\theta(x_i,y_{w,i})}{T_{w,i}}
 For the reward head, use the reward difference instead. Correct-order accuracy grants half credit for exact score ties:
 
 ```math
-\operatorname{Acc}=\frac{1}{n}\sum_{i=1}^{n}
+\mathrm{Acc}=\frac{1}{n}\sum_{i=1}^{n}
 \left[\mathbf{1}(m_i>0)+\frac12\mathbf{1}(m_i=0)\right]
 ```
 
 The length heuristic predicts the longer response as preferred and gives half credit for equal word counts. The paired difference in accuracy uses the same held-out examples:
 
 ```math
-\Delta=\operatorname{Acc}_{\mathrm{reward}}-\operatorname{Acc}_{\mathrm{length}}
+\Delta=\mathrm{Acc}_{\mathrm{reward}}-\mathrm{Acc}_{\mathrm{length}}
 ```
 
 The grouped bootstrap resamples complete exact-normalized prompt groups with replacement (1,000 draws, seed 99), preserving paired outcomes. Its 2.5th and 97.5th percentile estimates form the approximate 95% interval. This interval crosses zero in the recorded study; the observed gain is not conclusive.
@@ -773,7 +773,7 @@ For a first response y_1 with threshold tau, the policy creates one alternative 
 \mathcal{C}(x)=
 \begin{cases}
 \{y_1\},&r(x,y_1)\geq\tau \\
-\{y_1,y_2\},&r(x,y_1)<\tau
+\{y_1,y_2\},&\tau>r(x,y_1)
 \end{cases}
 ```
 
@@ -796,8 +796,8 @@ The selected model re-encodes the shared text history. This is not shared KV sta
 Scaled dot-product attention transforms queries Q, keys K and values V:
 
 ```math
-\operatorname{Attention}(Q,K,V)=
-\operatorname{softmax}\left(\frac{QK^{\top}}{\sqrt{d_k}}\right)V
+\mathrm{Attention}(Q,K,V)=
+\mathrm{softmax}\left(\frac{QK^{\top}}{\sqrt{d_k}}\right)V
 ```
 
 The causal model attends to prior tokens. KV caching preserves past key/value tensors so decoding does not repeatedly compute the prefix's representations. For approximate cache memory, with batch size B, L layers, sequence length T, H_kv key/value heads, head dimension d_h and b bytes per scalar:
@@ -813,7 +813,7 @@ Caching trades memory for computation. It does not eliminate attention to past t
 For a conceptual symmetric INT8 weight quantizer with scale s:
 
 ```math
-q=\operatorname{clip}\left(\operatorname{round}\left(\frac{w}{s}\right),-128,127\right),
+q=\mathrm{clip}\left(\mathrm{round}\left(\frac{w}{s}\right),-128,127\right),
 \qquad \hat{w}=sq
 ```
 
@@ -824,7 +824,7 @@ This illustrates the basic scale-and-round operation, not the exact PyTorch kern
 For one policy decision, total generated tokens include discarded responses. Aggregate throughput divides the sum of generated tokens by the sum of measured policy times:
 
 ```math
-\operatorname{TPS}_{\mathrm{policy}}=
+\mathrm{TPS}_{\mathrm{policy}}=
 \frac{\sum_{i=1}^{n}\sum_{j=1}^{k_i}T_{ij}}
 {\sum_{i=1}^{n}t_i}
 ```
@@ -833,18 +833,18 @@ The fixed-length runtime microbenchmark instead divides generated tokens by medi
 
 ```math
 \begin{aligned}
-\operatorname{Speedup}&=\frac{\operatorname{TPS}_{\mathrm{new}}}{\operatorname{TPS}_{\mathrm{baseline}}} \\
-\operatorname{LatencyReduction}(\%)&=
+\mathrm{Speedup}&=\frac{\mathrm{TPS}_{\mathrm{new}}}{\mathrm{TPS}_{\mathrm{baseline}}} \\
+\mathrm{LatencyReduction}(\%)&=
 100\left(1-\frac{t_{\mathrm{new}}}{t_{\mathrm{baseline}}}\right) \\
-\operatorname{SizeReduction}(\%)&=
+\mathrm{SizeReduction}(\%)&=
 100\left(1-\frac{S_{\mathrm{new}}}{S_{\mathrm{baseline}}}\right)
 \end{aligned}
 ```
 
 ```math
 \begin{aligned}
-\operatorname{ExtraCandidateRate}&=\frac{\sum_i\mathbf{1}(k_i>1)}{n} \\
-\operatorname{ReviewWinRate}&=\frac{W+0.5D}{W+L+D}
+\mathrm{ExtraCandidateRate}&=\frac{\sum_i\mathbf{1}(k_i>1)}{n} \\
+\mathrm{ReviewWinRate}&=\frac{W+0.5D}{W+L+D}
 \end{aligned}
 ```
 
