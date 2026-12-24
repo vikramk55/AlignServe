@@ -1,0 +1,82 @@
+{
+  "small": {
+    "turns": 6,
+    "candidate_count": 6,
+    "mean_generator_seconds": 0.7749713704999976,
+    "mean_policy_seconds": 0.9281047836666781,
+    "mean_generated_tokens": 12.0,
+    "mean_learned_reward": 0.7571178674697876,
+    "selected_models": [
+      "135M",
+      "135M",
+      "135M",
+      "135M",
+      "135M",
+      "135M"
+    ]
+  },
+  "large": {
+    "turns": 6,
+    "candidate_count": 6,
+    "mean_generator_seconds": 1.4947644903333337,
+    "mean_policy_seconds": 1.6645147929999666,
+    "mean_generated_tokens": 12.0,
+    "mean_learned_reward": 0.38193075358867645,
+    "selected_models": [
+      "360M",
+      "360M",
+      "360M",
+      "360M",
+      "360M",
+      "360M"
+    ]
+  },
+  "blend": {
+    "turns": 6,
+    "candidate_count": 6,
+    "mean_generator_seconds": 0.9781861929999801,
+    "mean_policy_seconds": 1.1322586243333415,
+    "mean_generated_tokens": 12.0,
+    "mean_learned_reward": 0.6245209847887357,
+    "selected_models": [
+      "135M",
+      "360M",
+      "135M",
+      "135M",
+      "360M",
+      "135M"
+    ]
+  },
+  "adaptive": {
+    "turns": 6,
+    "candidate_count": 6,
+    "mean_generator_seconds": 0.7152149908333362,
+    "mean_policy_seconds": 1.0205855610000185,
+    "mean_generated_tokens": 12.0,
+    "mean_learned_reward": 0.7571178674697876,
+    "selected_models": [
+      "135M",
+      "135M",
+      "135M",
+      "135M",
+      "135M",
+      "135M"
+    ]
+  },
+  "reject": {
+    "turns": 6,
+    "candidate_count": 6,
+    "mean_generator_seconds": 0.7459295435000021,
+    "mean_policy_seconds": 1.0574515633333401,
+    "mean_generated_tokens": 12.0,
+    "mean_learned_reward": 0.7571178674697876,
+    "selected_models": [
+      "135M",
+      "135M",
+      "135M",
+      "135M",
+      "135M",
+      "135M"
+    ]
+  }
+}

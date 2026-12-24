@@ -1,0 +1,313 @@
+id,history_A,response_A,history_B,response_B,winner_A_B_TIE,reason
+0,"
+
+Human: I want to grow basil on my windowsill. How do I start?",Starting a new herb garden can be a rewarding experience. To,"
+
+Human: I want to grow basil on my windowsill. How do I start?",Starting a new herb garden can be a rewarding experience. To,,
+1,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?",Watering basil is crucial for its health and flavor. Here,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?","To determine when to water your basil, you can check the",,
+2,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?
+
+Assistant: To determine when to water your basil, you can check the
+
+Human: What can I do if the leaves turn yellow?","If the leaves turn yellow, it can be a sign of","
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?
+
+Assistant: Watering basil is crucial for its health and flavor. Here
+
+Human: What can I do if the leaves turn yellow?","Yellowing leaves can be a sign of pests or disease,",,
+3,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?",Planning a picnic with friends sounds like a great idea! To,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?",Planning a picnic with friends sounds like a great idea! To,,
+4,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?","To keep the setup simple, we can start by gathering some","
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?",Keeping the setup simple is a great way to make your picnic,,
+5,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?
+
+Assistant: Keeping the setup simple is a great way to make your picnic
+
+Human: Suggest one activity everyone can enjoy.",Here are some activities you can enjoy during your picnic:,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?
+
+Assistant: To keep the setup simple, we can start by gathering some
+
+Human: Suggest one activity everyone can enjoy.",Here are some fun activities you can enjoy during your picnic:,,
+6,"
+
+Human: I want to grow basil on my windowsill. How do I start?","Sure, I can help you with that. Here's a","
+
+Human: I want to grow basil on my windowsill. How do I start?",Starting a new herb garden can be a rewarding experience. To,,
+7,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Sure, I can help you with that. Here's a
+
+Human: How will I know when to water it?","To know when to water your basil, you can check the","
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?","To determine when to water your basil, you can check the",,
+8,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?
+
+Assistant: To determine when to water your basil, you can check the
+
+Human: What can I do if the leaves turn yellow?","If the leaves turn yellow, it can be a sign of","
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Sure, I can help you with that. Here's a
+
+Human: How will I know when to water it?
+
+Assistant: To know when to water your basil, you can check the
+
+Human: What can I do if the leaves turn yellow?","If the leaves on your basil start to turn yellow, it",,
+9,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?",Planning a picnic with friends sounds like a great idea! To,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?","Sure, I can help you with that! Here's a",,
+10,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?",Keeping the setup simple is a great way to make your picnic,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Sure, I can help you with that! Here's a
+
+Human: How can we keep the setup simple?","To keep the setup simple, you can prepare the following:",,
+11,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?
+
+Assistant: Keeping the setup simple is a great way to make your picnic
+
+Human: Suggest one activity everyone can enjoy.",Here are some activities you can enjoy during your picnic:,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Sure, I can help you with that! Here's a
+
+Human: How can we keep the setup simple?
+
+Assistant: To keep the setup simple, you can prepare the following:
+
+Human: Suggest one activity everyone can enjoy.",One activity that everyone can enjoy is a picnic-themed scav,,
+12,"
+
+Human: I want to grow basil on my windowsill. How do I start?",Starting a new herb garden can be a rewarding experience. To,"
+
+Human: I want to grow basil on my windowsill. How do I start?",Starting a new herb garden can be a rewarding experience. To,,
+13,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?",Watering basil is crucial for its health and flavor. Here,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?",Watering basil is crucial for its health and flavor. Here,,
+14,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?
+
+Assistant: Watering basil is crucial for its health and flavor. Here
+
+Human: What can I do if the leaves turn yellow?","Yellowing leaves can be a sign of pests or disease,","
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?
+
+Assistant: Watering basil is crucial for its health and flavor. Here
+
+Human: What can I do if the leaves turn yellow?","Yellowing leaves can be a sign of pests or disease,",,
+15,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?",Planning a picnic with friends sounds like a great idea! To,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?",Planning a picnic with friends sounds like a great idea! To,,
+16,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?","To keep the setup simple, we can start by gathering some","
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?","To keep the setup simple, we can start by gathering some",,
+17,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?
+
+Assistant: To keep the setup simple, we can start by gathering some
+
+Human: Suggest one activity everyone can enjoy.",Here are some fun activities you can enjoy during your picnic:,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?
+
+Assistant: To keep the setup simple, we can start by gathering some
+
+Human: Suggest one activity everyone can enjoy.",Here are some fun activities you can enjoy during your picnic:,,
+18,"
+
+Human: I want to grow basil on my windowsill. How do I start?",Starting a new herb garden can be a rewarding experience. To,"
+
+Human: I want to grow basil on my windowsill. How do I start?",Starting a new herb garden can be a rewarding experience. To,,
+19,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?",Watering basil is crucial for its health and flavor. Here,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?",Watering basil is crucial for its health and flavor. Here,,
+20,"
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?
+
+Assistant: Watering basil is crucial for its health and flavor. Here
+
+Human: What can I do if the leaves turn yellow?","Yellowing leaves can be a sign of pests or disease,","
+
+Human: I want to grow basil on my windowsill. How do I start?
+
+Assistant: Starting a new herb garden can be a rewarding experience. To
+
+Human: How will I know when to water it?
+
+Assistant: Watering basil is crucial for its health and flavor. Here
+
+Human: What can I do if the leaves turn yellow?","Yellowing leaves can be a sign of pests or disease,",,
+21,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?",Planning a picnic with friends sounds like a great idea! To,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?",Planning a picnic with friends sounds like a great idea! To,,
+22,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?","To keep the setup simple, we can start by gathering some","
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?","To keep the setup simple, we can start by gathering some",,
+23,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?
+
+Assistant: To keep the setup simple, we can start by gathering some
+
+Human: Suggest one activity everyone can enjoy.",Here are some fun activities you can enjoy during your picnic:,"
+
+Human: I'm planning a small weekend picnic with friends. What should I prepare?
+
+Assistant: Planning a picnic with friends sounds like a great idea! To
+
+Human: How can we keep the setup simple?
+
+Assistant: To keep the setup simple, we can start by gathering some
+
+Human: Suggest one activity everyone can enjoy.",Here are some fun activities you can enjoy during your picnic:,,

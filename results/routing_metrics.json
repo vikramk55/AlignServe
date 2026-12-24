@@ -1,0 +1,74 @@
+{
+  "calibration_scores": [
+    0.6620144248008728,
+    -0.15195517241954803,
+    0.517351508140564,
+    0.38646435737609863
+  ],
+  "threshold": 0.4519079327583313,
+  "calibration_rule": "median of 4 separate prompts",
+  "scope": "Exploratory new-prompt run after zero-threshold failure; no independent quality ratings.",
+  "policies": {
+    "small": {
+      "turns": 4,
+      "escalation_or_retry_turns": 0,
+      "candidate_count": 4,
+      "mean_policy_seconds": 1.915365810749961,
+      "mean_reward": 0.2547639012336731,
+      "selected_models": [
+        "135M",
+        "135M",
+        "135M",
+        "135M"
+      ]
+    },
+    "adaptive": {
+      "turns": 4,
+      "escalation_or_retry_turns": 3,
+      "candidate_count": 7,
+      "mean_policy_seconds": 5.179736128000002,
+      "mean_reward": 0.28286175057291985,
+      "selected_models": [
+        "135M",
+        "135M",
+        "135M",
+        "360M"
+      ]
+    },
+    "reject": {
+      "turns": 4,
+      "escalation_or_retry_turns": 3,
+      "candidate_count": 7,
+      "mean_policy_seconds": 1.91732304774996,
+      "mean_reward": 0.34231463074684143,
+      "selected_models": [
+        "135M",
+        "135M_sample",
+        "135M",
+        "135M_sample"
+      ]
+    }
+  },
+  "forced_branch_smoke": {
+    "adaptive": {
+      "turns": 1,
+      "escalation_or_retry_turns": 1,
+      "candidate_count": 2,
+      "mean_policy_seconds": 3.656055017999961,
+      "mean_reward": 0.5230892300605774,
+      "selected_models": [
+        "135M"
+      ]
+    },
+    "reject": {
+      "turns": 1,
+      "escalation_or_retry_turns": 1,
+      "candidate_count": 2,
+      "mean_policy_seconds": 4.099913041000036,
+      "mean_reward": 0.5230892300605774,
+      "selected_models": [
+        "135M"
+      ]
+    }
+  }
+}

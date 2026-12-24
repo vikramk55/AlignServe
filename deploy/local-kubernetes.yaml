@@ -1,0 +1,75 @@
+# Single-node development manifest: requires local PVCs with model weights and adapter.
+# Build/load alignserve:local into the local cluster before applying.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: alignserve
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: alignserve}
+  template:
+    metadata:
+      labels: {app: alignserve}
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: model-gateway
+          image: alignserve:local
+          imagePullPolicy: IfNotPresent
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+          ports: [{containerPort: 8000}]
+          resources:
+            requests: {cpu: "2", memory: 3Gi}
+            limits: {cpu: "4", memory: 7Gi}
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+              httpHeaders: [{name: Host, value: localhost}]
+            initialDelaySeconds: 20
+            periodSeconds: 10
+          startupProbe:
+            httpGet:
+              path: /health
+              port: 8000
+              httpHeaders: [{name: Host, value: localhost}]
+            failureThreshold: 60
+            periodSeconds: 5
+          volumeMounts:
+            - {name: models, mountPath: /models, readOnly: true}
+            - {name: runs, mountPath: /runs}
+      volumes:
+        - name: models
+          persistentVolumeClaim: {claimName: alignserve-models}
+        - name: runs
+          persistentVolumeClaim: {claimName: alignserve-runs}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: alignserve
+spec:
+  type: ClusterIP
+  selector: {app: alignserve}
+  ports: [{port: 8000, targetPort: 8000}]
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: alignserve-local-only
+spec:
+  podSelector: {matchLabels: {app: alignserve}}
+  policyTypes: [Ingress, Egress]
+  ingress: []
+  egress: []

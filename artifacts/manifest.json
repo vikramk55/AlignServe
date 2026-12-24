@@ -1,0 +1,9 @@
+{
+  "purpose": "verified CPU-pilot trained weights; no pretrained base weights",
+  "sha256": {
+    "dpo_adapter.pt": "933d67601c077b430532c5df598f7e9944925bc02dc96ea8c9a585c1a5b2939d",
+    "rl_adapter.pt": "684f3f22cd224c6d48c1df303432a556a6157e4e0b9991da170333a564dac243",
+    "reward_head.pt": "8cd292794870c950315ac705d93d60ef1fea1801bac734a7237d2d7ecb2cdbcb",
+    "sft_adapter.pt": "3f390c9be90eba84a60eaf7f0fb8176d5f4b88670b829d9e8345da3b1a7f0729"
+  }
+}

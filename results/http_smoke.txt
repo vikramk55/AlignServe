@@ -1,0 +1,101 @@
+Loaded models: ['135M', '360M'] | Profile: full
+{
+  "strategy": "small",
+  "selected": {
+    "model": "135M",
+    "text": "The sky looks blue because the Earth's",
+    "tokens": 8,
+    "seconds": 0.888101139000014
+  },
+  "policy_seconds": 1.114920311999981,
+  "generated_tokens": 8,
+  "attempts": [
+    {
+      "model": "135M",
+      "text": "The sky looks blue because the Earth's",
+      "tokens": 8,
+      "seconds": 0.888101139000014,
+      "reward": 0.007738232612609863
+    }
+  ]
+}
+{
+  "strategy": "reject",
+  "selected": {
+    "model": "135M sampled",
+    "text": "The sky appears blue in simple terms because",
+    "tokens": 8,
+    "seconds": 0.9908201190000341
+  },
+  "policy_seconds": 2.489865454999972,
+  "generated_tokens": 16,
+  "attempts": [
+    {
+      "model": "135M",
+      "text": "The sky looks blue because the Earth's",
+      "tokens": 8,
+      "seconds": 0.8398476700000401,
+      "reward": 0.007738418877124786
+    },
+    {
+      "model": "135M sampled",
+      "text": "The sky appears blue in simple terms because",
+      "tokens": 8,
+      "seconds": 0.9908201190000341,
+      "reward": 0.07042194902896881
+    }
+  ]
+}
+{
+  "strategy": "blend",
+  "selected": {
+    "model": "360M",
+    "text": "Imagine you're standing in a field of",
+    "tokens": 8,
+    "seconds": 1.7230465249999725
+  },
+  "policy_seconds": 2.10383660399998,
+  "generated_tokens": 8,
+  "attempts": [
+    {
+      "model": "360M",
+      "text": "Imagine you're standing in a field of",
+      "tokens": 8,
+      "seconds": 1.7230465249999725,
+      "reward": 0.02145649492740631
+    }
+  ]
+}
+{
+  "strategy": "adaptive",
+  "selected": {
+    "model": "360M",
+    "text": "The sky appears blue because of a thing",
+    "tokens": 8,
+    "seconds": 2.2424667829999976
+  },
+  "policy_seconds": 4.226764162999984,
+  "generated_tokens": 16,
+  "attempts": [
+    {
+      "model": "135M",
+      "text": "The sky looks blue because the Earth's",
+      "tokens": 8,
+      "seconds": 1.400502859000028,
+      "reward": 0.007738418877124786
+    },
+    {
+      "model": "360M",
+      "text": "The sky appears blue because of a thing",
+      "tokens": 8,
+      "seconds": 2.2424667829999976,
+      "reward": 0.05371168255805969
+    }
+  ]
+}
+Blind comparison, no consent: {
+  "A": "The sky appears blue because of a thing",
+  "B": "The sky looks blue because the Earth's",
+  "stored": false
+}
+PASS: real generation, forced rejection, applicable full-profile branches and no-consent data isolation.

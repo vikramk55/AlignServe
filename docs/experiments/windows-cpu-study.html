@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlignServe · Research evidence</title><style>:root {
+  color-scheme: light;
+  --ink: #172c42;
+  --muted: #5c6e7e;
+  --accent: #087b70;
+  --line: #dbe4eb;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: #f3f6f9;
+  font-size: 14px;
+  line-height: 1.55;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.wrap {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+header {
+  background: #152f48;
+  color: #fff;
+  border-bottom: 3px solid #3eab9a;
+}
+.header-inner {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-top: 13px;
+  padding-bottom: 13px;
+}
+.brand {
+  font-size: 19px;
+  letter-spacing: -0.03em;
+}
+.brand span {
+  color: #b9cbd9;
+  font-size: 13px;
+  font-weight: 500;
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 7px 10px;
+  color: #e7eff5;
+  text-decoration: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+nav a:hover {
+  background: #294b62;
+}
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #4ab6a6;
+  outline-offset: 3px;
+}
+main {
+  padding-top: 24px !important;
+  padding-bottom: 32px !important;
+}
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+h1 {
+  font-size: clamp(26px, 4vw, 37px);
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+  margin: 0;
+}
+h2 {
+  font-size: 21px;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  margin: 0 0 12px;
+}
+h3 {
+  font-size: 15px;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+p {
+  margin: 8px 0;
+}
+.intro p,
+.muted {
+  color: var(--muted);
+  font-size: 12px;
+}
+.source-tag {
+  padding: 7px 12px;
+  border-radius: 7px;
+  background: #e2f1ed;
+  color: #075e55;
+  font-weight: 650;
+  font-size: 12px;
+}
+.scope,
+.notice {
+  padding: 10px 13px;
+  border-radius: 8px;
+  background: #fff8e8;
+  color: #75551f;
+  border: 1px solid #eadab4;
+  font-size: 12px;
+}
+section {
+  margin: 27px 0 30px;
+  scroll-margin-top: 15px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 12px 0;
+}
+.panel {
+  background: white;
+  padding: 17px 19px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  min-width: 0;
+  margin: 12px 0;
+  box-shadow: 0 2px 7px #142c4305;
+}
+.grid .panel {
+  margin: 0;
+}
+.big {
+  font-size: 35px;
+  color: var(--accent);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.bars {
+  margin-top: 13px;
+}
+.bar {
+  display: grid;
+  grid-template-columns: minmax(105px, 145px) minmax(0, 1fr) minmax(65px, auto);
+  align-items: center;
+  gap: 10px;
+  margin: 11px 0;
+  font-size: 12px;
+}
+.bar strong {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.track {
+  height: 12px;
+  border-radius: 4px;
+  background: #e8edf3;
+  overflow: hidden;
+}
+.fill {
+  height: 100%;
+  border-radius: 4px;
+  background: var(--accent);
+}
+.trend {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  min-height: 145px;
+  overflow-x: auto;
+  padding: 7px 0;
+}
+.point {
+  min-width: 39px;
+  flex: 1;
+  display: grid;
+  grid-template-rows: 20px 100px 18px;
+  text-align: center;
+  font-size: 10px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.column {
+  display: flex;
+  align-items: flex-end;
+  border-bottom: 1px solid var(--line);
+  background: #f3f6f9;
+}
+.column div {
+  width: 100%;
+  background: #438f93;
+  border-radius: 4px 4px 0 0;
+}
+.point span {
+  color: var(--ink);
+  font-weight: 650;
+}
+.table-wrap {
+  max-width: 100%;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 12px;
+  white-space: nowrap;
+}
+th,
+td {
+  padding: 9px 11px;
+  text-align: right;
+  border-bottom: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+th {
+  background: #f1f5f8;
+  color: var(--muted);
+  font-weight: 650;
+}
+td:first-child,
+th:first-child {
+  text-align: left;
+}
+tr:last-child td {
+  border-bottom: 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--accent);
+  font-size: 12px;
+}
+details[open] summary {
+  margin-bottom: 8px;
+}
+footer {
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+  color: var(--muted);
+  font-size: 12px;
+}
+@media (max-width: 720px) {
+  .wrap {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .panel {
+    padding: 14px;
+  }
+  .bar {
+    grid-template-columns: 105px minmax(0, 1fr) 65px;
+    gap: 7px;
+  }
+  nav {
+    gap: 3px;
+  }
+}
+
+/* Study-summary layer; original charts and measurements are unchanged. */
+.headline-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 12px 0;
+}
+.headline-grid .headline {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  border-top: 3px solid var(--accent);
+}
+.headline .big { line-height: 1.2; letter-spacing: -0.035em; }
+.headline-baseline { font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; }
+.headline-note { margin-top: 0; }
+.headline a { color: var(--accent); font-size: 12px; font-weight: 650; margin-top: auto; padding-top: 8px; }
+.calculation-table th[scope="row"] { background: white; color: var(--ink); font-weight: 600; }
+.calculation-table td:nth-child(2) { text-align: left; white-space: normal; min-width: 190px; }
+.calculation-table td:last-child { white-space: nowrap; }
+@media (max-width: 1000px) { .headline-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .headline-grid { grid-template-columns: 1fr; } }
+</style></head>
+<body><header><div class="wrap header-inner"><strong class="brand">AlignServe <span> / Research evidence</span></strong>
+<nav><a href="#summary">Summary</a><a href="#reward">Reward</a><a href="#posttraining">Post-training</a><a href="#runtime">Inference</a><a href="#routing">Routing</a><a href="#review">Review</a></nav></div></header>
+<main class="wrap"><div class="intro"><div><h1>Experiment results</h1><p>Recorded measurements · Windows CPU study · 2026-12-24</p></div>
+<span class="source-tag">Offline evidence</span></div>
+<p class="scope">Only available measurement files are shown. These experiments are small research pilots, not production A/B tests. 
+Reward scores are model-derived proxies and must not be interpreted as retention or satisfaction. The blinded ratings apply to the original conversation pilot, not the separately calibrated routing trial.</p>
+<p>Training evidence: PyTorch 2.16.0+cpu · Transformers 5.27.1 · seed 31.</p>
+<section id="summary" aria-labelledby="summary-heading">
+<h2 id="summary-heading">Research results at a glance</h2>
+<p class="muted">Derived from the recorded Windows CPU aggregate JSON, using unrounded inputs. The detailed measurements below have not changed.</p>
+<div class="headline-grid"><article class="panel headline"><h3>Held-out reward accuracy</h3><div class="big">64.06%</div><p class="headline-baseline">Length heuristic: 53.91%</p><p class="muted headline-note">+10.16 percentage points; 95% paired interval -3.91 to +24.22 pp. Not conclusive.</p><a href="#reward">View measurements</a></article><article class="panel headline"><h3>KV cache throughput</h3><div class="big">2.07×</div><p class="headline-baseline">3.318 → 6.865 tokens/s</p><p class="muted headline-note">Cached vs uncached SDPA; identical output tokens.</p><a href="#runtime">View measurements</a></article><article class="panel headline"><h3>INT8 state size reduction</h3><div class="big">53.89%</div><p class="headline-baseline">538.167 → 248.138 MB</p><p class="muted headline-note">Serialized state, not peak RAM. Generated tokens differ.</p><a href="#runtime">View measurements</a></article><article class="panel headline"><h3>Blending latency reduction</h3><div class="big">27.64%</div><p class="headline-baseline">2.188 → 1.583 s/turn</p><p class="muted headline-note">Compared with 360M-only; six turns per policy.</p><a href="#routing">View measurements</a></article><article class="panel headline"><h3>Policy checkpoint accuracy</h3><div class="big">54.17%</div><p class="headline-baseline">Base = SFT = DPO = reward-guided RL</p><p class="muted headline-note">No measured improvement on 24 held-out pairs; 61,440 trainable parameters (0.046%).</p><a href="#posttraining">View measurements</a></article><article class="panel headline"><h3>Calibrated rejection reward</h3><div class="big">+0.1805</div><p class="headline-baseline">0.2483 → 0.4287</p><p class="muted headline-note">Learned proxy only; 1.96× policy time and 7 vs 4 candidates.</p><a href="#routing">View measurements</a></article></div>
+<article class="panel"><h3>How the headline results are calculated</h3>
+<p class="muted">Displayed inputs are rounded for readability; ratios and differences are calculated before rounding. The blinded preference rate is descriptive and reviewer independence is not established.</p>
+<div class="table-wrap calculation-table"><table><thead><tr><th scope="col">Metric</th><th scope="col">Calculation</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">Reward accuracy gain</th><td>(64.06250 − 53.90625) percentage points</td><td><strong>+10.16 pp</strong></td></tr><tr><th scope="row">Reward fit loss reduction</th><td>100 × (1 − 0.369627 / 0.668872)</td><td><strong>44.74%</strong></td></tr><tr><th scope="row">KV cache throughput speedup</th><td>6.865411 / 3.317816</td><td><strong>2.07×</strong></td></tr><tr><th scope="row">INT8 throughput speedup (vs cached SDPA)</th><td>9.519443 / 6.865411</td><td><strong>1.39×</strong></td></tr><tr><th scope="row">INT8 serialized size reduction</th><td>100 × (1 − 248,137,617 / 538,167,007)</td><td><strong>53.89%</strong></td></tr><tr><th scope="row">Blend latency reduction (vs 360M)</th><td>100 × (1 − 1.583155 / 2.187932)</td><td><strong>27.64%</strong></td></tr><tr><th scope="row">Blend vs 360M descriptive win rate</th><td>100 × (4 + 0.5 × 2) / 6</td><td><strong>83.33%</strong></td></tr><tr><th scope="row">Calibrated rejection learned reward gain</th><td>0.428739 − 0.248255</td><td><strong>+0.1805</strong></td></tr><tr><th scope="row">Calibrated rejection policy time ratio</th><td>2.369940 / 1.208846</td><td><strong>1.96×</strong></td></tr></tbody></table></div>
+<p class="notice">INT8 was slightly slower than cached eager attention in this workload. The calibrated rejection trial has no independent human ratings. No production quality or retention improvement is established.</p></article>
+</section>
+<section id="reward"><h2>Reward model evaluation</h2><div class="grid"><article class="panel"><h3>Held-out preference accuracy</h3><p class="muted">128 fit / 32 validation / 64 test pairs</p><div class="bars"><div class="bar"><span>Random expectation</span><div class="track" aria-hidden="true"><div class="fill" style="width:50.000%"></div></div><strong>50.00%</strong></div><div class="bar"><span>Length heuristic</span><div class="track" aria-hidden="true"><div class="fill" style="width:53.906%"></div></div><strong>53.91%</strong></div><div class="bar"><span>Neural reward</span><div class="track" aria-hidden="true"><div class="fill" style="width:64.062%"></div></div><strong>64.06%</strong></div></div></article><article class="panel"><h3>Paired improvement and uncertainty</h3><p class="muted">Neural reward minus length heuristic</p><div class="big">+10.16 pp</div><p>95% grouped bootstrap interval: <strong>-3.91 to +24.22 pp</strong></p><p class="notice">The interval crosses zero; a reliable improvement is not established.</p></article></div><div class="grid"><article class="panel"><h3>Reward training loss</h3><div class="trend" aria-label="Values by step"><div class="point" title="Step 1: 0.6689"><span>0.669</span><div class="column"><div style="height:100.000%"></div></div><small>1</small></div><div class="point" title="Step 2: 0.6448"><span>0.645</span><div class="column"><div style="height:96.396%"></div></div><small>2</small></div><div class="point" title="Step 3: 0.6193"><span>0.619</span><div class="column"><div style="height:92.582%"></div></div><small>3</small></div><div class="point" title="Step 4: 0.5933"><span>0.593</span><div class="column"><div style="height:88.700%"></div></div><small>4</small></div><div class="point" title="Step 5: 0.5648"><span>0.565</span><div class="column"><div style="height:84.434%"></div></div><small>5</small></div><div class="point" title="Step 6: 0.5357"><span>0.536</span><div class="column"><div style="height:80.091%"></div></div><small>6</small></div><div class="point" title="Step 7: 0.5065"><span>0.506</span><div class="column"><div style="height:75.723%"></div></div><small>7</small></div><div class="point" title="Step 8: 0.4775"><span>0.477</span><div class="column"><div style="height:71.388%"></div></div><small>8</small></div><div class="point" title="Step 9: 0.4492"><span>0.449</span><div class="column"><div style="height:67.155%"></div></div><small>9</small></div><div class="point" title="Step 10: 0.4216"><span>0.422</span><div class="column"><div style="height:63.027%"></div></div><small>10</small></div><div class="point" title="Step 11: 0.3954"><span>0.395</span><div class="column"><div style="height:59.119%"></div></div><small>11</small></div><div class="point" title="Step 12: 0.3696"><span>0.370</span><div class="column"><div style="height:55.261%"></div></div><small>12</small></div></div><p class="muted">Zero-based height · step / epoch on horizontal axis</p><details><summary>Exact values</summary><div class="table-wrap"><table><thead><tr><th scope="col">Step</th><th scope="col">Measured value</th></tr></thead><tbody><tr><td>1</td><td>0.668872</td></tr><tr><td>2</td><td>0.644764</td></tr><tr><td>3</td><td>0.619254</td></tr><tr><td>4</td><td>0.593288</td></tr><tr><td>5</td><td>0.564754</td></tr><tr><td>6</td><td>0.535704</td></tr><tr><td>7</td><td>0.506488</td></tr><tr><td>8</td><td>0.477495</td></tr><tr><td>9</td><td>0.449183</td></tr><tr><td>10</td><td>0.421567</td></tr><tr><td>11</td><td>0.395433</td></tr><tr><td>12</td><td>0.369627</td></tr></tbody></table></div></details></article><article class="panel"><h3>Validation preference accuracy</h3><p class="muted">Best validation accuracy: 62.50%</p><div class="trend" aria-label="Values by step"><div class="point" title="Step 1: 53.1250%"><span>53.125</span><div class="column"><div style="height:53.125%"></div></div><small>1</small></div><div class="point" title="Step 2: 53.1250%"><span>53.125</span><div class="column"><div style="height:53.125%"></div></div><small>2</small></div><div class="point" title="Step 3: 50.0000%"><span>50.000</span><div class="column"><div style="height:50.000%"></div></div><small>3</small></div><div class="point" title="Step 4: 53.1250%"><span>53.125</span><div class="column"><div style="height:53.125%"></div></div><small>4</small></div><div class="point" title="Step 5: 56.2500%"><span>56.250</span><div class="column"><div style="height:56.250%"></div></div><small>5</small></div><div class="point" title="Step 6: 56.2500%"><span>56.250</span><div class="column"><div style="height:56.250%"></div></div><small>6</small></div><div class="point" title="Step 7: 62.5000%"><span>62.500</span><div class="column"><div style="height:62.500%"></div></div><small>7</small></div><div class="point" title="Step 8: 59.3750%"><span>59.375</span><div class="column"><div style="height:59.375%"></div></div><small>8</small></div><div class="point" title="Step 9: 59.3750%"><span>59.375</span><div class="column"><div style="height:59.375%"></div></div><small>9</small></div><div class="point" title="Step 10: 59.3750%"><span>59.375</span><div class="column"><div style="height:59.375%"></div></div><small>10</small></div><div class="point" title="Step 11: 59.3750%"><span>59.375</span><div class="column"><div style="height:59.375%"></div></div><small>11</small></div><div class="point" title="Step 12: 59.3750%"><span>59.375</span><div class="column"><div style="height:59.375%"></div></div><small>12</small></div></div><p class="muted">Zero-based height · step / epoch on horizontal axis</p><details><summary>Exact values</summary><div class="table-wrap"><table><thead><tr><th scope="col">Step</th><th scope="col">Measured value</th></tr></thead><tbody><tr><td>1</td><td>53.125000%</td></tr><tr><td>2</td><td>53.125000%</td></tr><tr><td>3</td><td>50.000000%</td></tr><tr><td>4</td><td>53.125000%</td></tr><tr><td>5</td><td>56.250000%</td></tr><tr><td>6</td><td>56.250000%</td></tr><tr><td>7</td><td>62.500000%</td></tr><tr><td>8</td><td>59.375000%</td></tr><tr><td>9</td><td>59.375000%</td></tr><tr><td>10</td><td>59.375000%</td></tr><tr><td>11</td><td>59.375000%</td></tr><tr><td>12</td><td>59.375000%</td></tr></tbody></table></div></details></article></div></section><section id="posttraining"><h2>Post-training</h2><div class="grid"><article class="panel"><h3>Held-out pairwise accuracy</h3><p class="muted">24 evaluation pairs; normalized log-probability</p><div class="bars"><div class="bar"><span>Base</span><div class="track" aria-hidden="true"><div class="fill" style="width:54.167%"></div></div><strong>54.17%</strong></div><div class="bar"><span>SFT</span><div class="track" aria-hidden="true"><div class="fill" style="width:54.167%"></div></div><strong>54.17%</strong></div><div class="bar"><span>DPO</span><div class="track" aria-hidden="true"><div class="fill" style="width:54.167%"></div></div><strong>54.17%</strong></div><div class="bar"><span>Reward-guided RL</span><div class="track" aria-hidden="true"><div class="fill" style="width:54.167%"></div></div><strong>54.17%</strong></div></div></article><article class="panel"><h3>Stage outcomes</h3><p class="muted">61,440 updated model parameters</p><div class="table-wrap"><table><thead><tr><th scope="col">Stage</th><th scope="col">Accuracy</th><th scope="col">Mean margin</th></tr></thead><tbody><tr><td>Base</td><td>54.17%</td><td>0.052367</td></tr><tr><td>SFT</td><td>54.17%</td><td>0.053387</td></tr><tr><td>DPO</td><td>54.17%</td><td>0.053676</td></tr><tr><td>Reward-guided RL</td><td>54.17%</td><td>0.053535</td></tr></tbody></table></div></article></div><article class="panel"><h3>SFT objective</h3><p class="muted">Per-step losses use different examples; not a convergence proof.</p><div class="trend" aria-label="Values by step"><div class="point" title="Step 1: 3.4621"><span>3.462</span><div class="column"><div style="height:94.318%"></div></div><small>1</small></div><div class="point" title="Step 2: 1.4720"><span>1.472</span><div class="column"><div style="height:40.103%"></div></div><small>2</small></div><div class="point" title="Step 3: 3.3070"><span>3.307</span><div class="column"><div style="height:90.091%"></div></div><small>3</small></div><div class="point" title="Step 4: 3.6707"><span>3.671</span><div class="column"><div style="height:100.000%"></div></div><small>4</small></div><div class="point" title="Step 5: 3.4038"><span>3.404</span><div class="column"><div style="height:92.730%"></div></div><small>5</small></div><div class="point" title="Step 6: 3.2500"><span>3.250</span><div class="column"><div style="height:88.538%"></div></div><small>6</small></div><div class="point" title="Step 7: 2.8166"><span>2.817</span><div class="column"><div style="height:76.731%"></div></div><small>7</small></div><div class="point" title="Step 8: 3.1727"><span>3.173</span><div class="column"><div style="height:86.433%"></div></div><small>8</small></div><div class="point" title="Step 9: 2.9310"><span>2.931</span><div class="column"><div style="height:79.848%"></div></div><small>9</small></div><div class="point" title="Step 10: 3.1755"><span>3.175</span><div class="column"><div style="height:86.509%"></div></div><small>10</small></div><div class="point" title="Step 11: 2.2851"><span>2.285</span><div class="column"><div style="height:62.252%"></div></div><small>11</small></div><div class="point" title="Step 12: 2.8533"><span>2.853</span><div class="column"><div style="height:77.731%"></div></div><small>12</small></div></div><p class="muted">Zero-based height · step / epoch on horizontal axis</p><details><summary>Exact values</summary><div class="table-wrap"><table><thead><tr><th scope="col">Step</th><th scope="col">Measured value</th></tr></thead><tbody><tr><td>1</td><td>3.462144</td></tr><tr><td>2</td><td>1.472049</td></tr><tr><td>3</td><td>3.306972</td></tr><tr><td>4</td><td>3.670705</td></tr><tr><td>5</td><td>3.403828</td></tr><tr><td>6</td><td>3.249953</td></tr><tr><td>7</td><td>2.816566</td></tr><tr><td>8</td><td>3.172715</td></tr><tr><td>9</td><td>2.930990</td></tr><tr><td>10</td><td>3.175481</td></tr><tr><td>11</td><td>2.285085</td></tr><tr><td>12</td><td>2.853287</td></tr></tbody></table></div></details></article><article class="panel"><h3>DPO objective</h3><p class="muted">Per-step losses use different examples; not a convergence proof.</p><div class="trend" aria-label="Values by step"><div class="point" title="Step 1: 0.6931"><span>0.693</span><div class="column"><div style="height:98.519%"></div></div><small>1</small></div><div class="point" title="Step 2: 0.6932"><span>0.693</span><div class="column"><div style="height:98.520%"></div></div><small>2</small></div><div class="point" title="Step 3: 0.6912"><span>0.691</span><div class="column"><div style="height:98.236%"></div></div><small>3</small></div><div class="point" title="Step 4: 0.7032"><span>0.703</span><div class="column"><div style="height:99.945%"></div></div><small>4</small></div><div class="point" title="Step 5: 0.6973"><span>0.697</span><div class="column"><div style="height:99.105%"></div></div><small>5</small></div><div class="point" title="Step 6: 0.7028"><span>0.703</span><div class="column"><div style="height:99.886%"></div></div><small>6</small></div><div class="point" title="Step 7: 0.6972"><span>0.697</span><div class="column"><div style="height:99.101%"></div></div><small>7</small></div><div class="point" title="Step 8: 0.6936"><span>0.694</span><div class="column"><div style="height:98.587%"></div></div><small>8</small></div><div class="point" title="Step 9: 0.7036"><span>0.704</span><div class="column"><div style="height:100.000%"></div></div><small>9</small></div><div class="point" title="Step 10: 0.6941"><span>0.694</span><div class="column"><div style="height:98.657%"></div></div><small>10</small></div></div><p class="muted">Zero-based height · step / epoch on horizontal axis</p><details><summary>Exact values</summary><div class="table-wrap"><table><thead><tr><th scope="col">Step</th><th scope="col">Measured value</th></tr></thead><tbody><tr><td>1</td><td>0.693147</td></tr><tr><td>2</td><td>0.693157</td></tr><tr><td>3</td><td>0.691155</td></tr><tr><td>4</td><td>0.703181</td></tr><tr><td>5</td><td>0.697276</td></tr><tr><td>6</td><td>0.702765</td></tr><tr><td>7</td><td>0.697243</td></tr><tr><td>8</td><td>0.693631</td></tr><tr><td>9</td><td>0.703569</td></tr><tr><td>10</td><td>0.694123</td></tr></tbody></table></div></details></article><article class="panel"><h3>Reward-guided RL updates</h3><p class="muted">Experimental REINFORCE variant, not PPO or GRPO.</p><div class="table-wrap"><table><thead><tr><th scope="col">Step</th><th scope="col">Mean reward</th><th scope="col">Reward std</th><th scope="col">Sampled log ratio</th><th scope="col">Loss</th></tr></thead><tbody><tr><td>1</td><td>0.5308</td><td>0.2026</td><td>0.0310</td><td>-1.4750</td></tr><tr><td>2</td><td>0.3130</td><td>0.4481</td><td>0.0181</td><td>2.3301</td></tr><tr><td>3</td><td>0.7881</td><td>0.0408</td><td>0.0086</td><td>0.6314</td></tr><tr><td>4</td><td>0.3878</td><td>0.0812</td><td>0.0105</td><td>1.0140</td></tr></tbody></table></div></article><p class="notice">Small pilot. Stage accuracy and margins are descriptive; verify on fresh independent data.</p></section><section id="runtime"><h2>Inference efficiency</h2><div class="grid"><article class="panel"><h3>Generation throughput</h3><p class="muted">Higher is faster.</p><div class="bars"><div class="bar"><span>SDPA / cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:70.369%"></div></div><strong>6.87 t/s</strong></div><div class="bar"><span>SDPA / no cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:34.007%"></div></div><strong>3.32 t/s</strong></div><div class="bar"><span>Eager / cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:100.000%"></div></div><strong>9.76 t/s</strong></div><div class="bar"><span>INT8 / cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:97.572%"></div></div><strong>9.52 t/s</strong></div></div></article><article class="panel"><h3>Median generation time</h3><p class="muted">Lower is faster.</p><div class="bars"><div class="bar"><span>SDPA / cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:48.327%"></div></div><strong>1.75 s</strong></div><div class="bar"><span>SDPA / no cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:100.000%"></div></div><strong>3.62 s</strong></div><div class="bar"><span>Eager / cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:34.007%"></div></div><strong>1.23 s</strong></div><div class="bar"><span>INT8 / cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:34.853%"></div></div><strong>1.26 s</strong></div></div></article></div><div class="grid"><article class="panel"><h3>One-token call latency</h3><p class="muted">TTFT proxy, not streaming TTFT.</p><div class="bars"><div class="bar"><span>SDPA / cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:100.000%"></div></div><strong>0.47 s</strong></div><div class="bar"><span>SDPA / no cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:61.646%"></div></div><strong>0.29 s</strong></div><div class="bar"><span>Eager / cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:65.452%"></div></div><strong>0.31 s</strong></div><div class="bar"><span>INT8 / cache</span><div class="track" aria-hidden="true"><div class="fill" style="width:73.932%"></div></div><strong>0.35 s</strong></div></div></article><article class="panel"><h3>Repeat measurements</h3><p class="muted">4 CPU threads; warmed serial generation.</p><div class="table-wrap"><table><thead><tr><th scope="col">Variant</th><th scope="col">Prompt tokens</th><th scope="col">Output tokens</th><th scope="col">Repeats</th></tr></thead><tbody><tr><td>SDPA / cache</td><td>109</td><td>12</td><td>3</td></tr><tr><td>SDPA / no cache</td><td>109</td><td>12</td><td>3</td></tr><tr><td>Eager / cache</td><td>109</td><td>12</td><td>3</td></tr><tr><td>INT8 / cache</td><td>109</td><td>12</td><td>3</td></tr></tbody></table></div></article></div><div class="grid"><article class="panel"><h3>Serialized model state</h3><p class="muted">Disk serialization size, not peak resident memory.</p><div class="bars"><div class="bar"><span>FP32</span><div class="track" aria-hidden="true"><div class="fill" style="width:100.000%"></div></div><strong>538.17 MB</strong></div><div class="bar"><span>INT8</span><div class="track" aria-hidden="true"><div class="fill" style="width:46.108%"></div></div><strong>248.14 MB</strong></div></div></article><article class="panel"><h3>Output identity</h3><p class="muted">Different output tokens do not by themselves establish quality loss or parity.</p><div class="table-wrap"><table><thead><tr><th scope="col">Comparison</th><th scope="col">Result</th></tr></thead><tbody><tr><td>Cache token equality</td><td>True</td></tr><tr><td>Eager token equality</td><td>True</td></tr><tr><td>INT8 token-position identity</td><td>0.00%</td></tr></tbody></table></div></article></div><p class="notice">Hardware- and workload-dependent CPU results. No GPU or production throughput claim.</p></section><section id="routing"><h2>Routing and model blending</h2><article class="panel"><h3>Conversation pilot</h3><p class="muted">Original scripted conversations; initial zero threshold.</p><div class="table-wrap"><table><thead><tr><th scope="col">Policy</th><th scope="col">Turns</th><th scope="col">Candidates</th><th scope="col">Policy s/turn</th><th scope="col">Mean reward</th><th scope="col">Selected model counts</th></tr></thead><tbody><tr><td>135M baseline</td><td>6</td><td>6</td><td>1.431</td><td>0.7474</td><td>135M: 6</td></tr><tr><td>360M baseline</td><td>6</td><td>6</td><td>2.188</td><td>0.3688</td><td>360M: 6</td></tr><tr><td>Alternating blend</td><td>6</td><td>6</td><td>1.583</td><td>0.6141</td><td>135M: 4, 360M: 2</td></tr><tr><td>Adaptive escalation</td><td>6</td><td>6</td><td>1.286</td><td>0.7474</td><td>135M: 6</td></tr><tr><td>Reward rejection</td><td>6</td><td>6</td><td>1.292</td><td>0.7474</td><td>135M: 6</td></tr></tbody></table></div></article><div class="grid"><article class="panel"><h3>Calibrated policy latency</h3><p class="muted">Threshold: 0.4473 · median of 4 separate prompts</p><div class="bars"><div class="bar"><span>135M baseline</span><div class="track" aria-hidden="true"><div class="fill" style="width:42.951%"></div></div><strong>1.21 s</strong></div><div class="bar"><span>Adaptive escalation</span><div class="track" aria-hidden="true"><div class="fill" style="width:100.000%"></div></div><strong>2.81 s</strong></div><div class="bar"><span>Reward rejection</span><div class="track" aria-hidden="true"><div class="fill" style="width:84.206%"></div></div><strong>2.37 s</strong></div></div></article><article class="panel"><h3>Additional candidate rate</h3><p class="muted">Fraction of observed turns with a second candidate.</p><div class="bars"><div class="bar"><span>135M baseline</span><div class="track" aria-hidden="true"><div class="fill" style="width:0.000%"></div></div><strong>0.00%</strong></div><div class="bar"><span>Adaptive escalation</span><div class="track" aria-hidden="true"><div class="fill" style="width:75.000%"></div></div><strong>75.00%</strong></div><div class="bar"><span>Reward rejection</span><div class="track" aria-hidden="true"><div class="fill" style="width:75.000%"></div></div><strong>75.00%</strong></div></div></article></div><article class="panel"><h3>Calibrated evaluation</h3><p class="muted">Fresh scripted test conversations; forced branch checks excluded.</p><div class="table-wrap"><table><thead><tr><th scope="col">Policy</th><th scope="col">Turns</th><th scope="col">Candidates</th><th scope="col">Policy s/turn</th><th scope="col">Mean reward</th><th scope="col">Selected model counts</th></tr></thead><tbody><tr><td>135M baseline</td><td>4</td><td>4</td><td>1.209</td><td>0.2483</td><td>135M: 4</td></tr><tr><td>Adaptive escalation</td><td>4</td><td>7</td><td>2.814</td><td>0.2758</td><td>135M: 3, 360M: 1</td></tr><tr><td>Reward rejection</td><td>4</td><td>7</td><td>2.370</td><td>0.4287</td><td>135M: 2, 135M sampled: 2</td></tr></tbody></table></div></article><p class="notice">Learned reward is not independent quality evidence. Distinct conversation histories confound direct comparisons.</p></section><section id="review"><h2>Blinded preference review</h2><article class="panel"><h3>Recorded blinded preference ratings</h3><p class="muted">* Descriptive half-credit for ties; six comparisons per category. Reviewer independence is not recorded. No retention claim.</p><div class="table-wrap"><table><thead><tr><th scope="col">Comparison</th><th scope="col">Wins</th><th scope="col">Losses</th><th scope="col">Ties</th><th scope="col">Win rate*</th></tr></thead><tbody><tr><td>blend vs small</td><td>1</td><td>2</td><td>3</td><td>41.67%</td></tr><tr><td>blend vs large</td><td>4</td><td>0</td><td>2</td><td>83.33%</td></tr><tr><td>adaptive vs small</td><td>0</td><td>0</td><td>6</td><td>50.00%</td></tr><tr><td>reject vs small</td><td>0</td><td>0</td><td>6</td><td>50.00%</td></tr></tbody></table></div></article></section>
+<footer>AlignServe · Self-contained report generated from aggregate experiment JSON. No external assets or model calls.</footer></main></body></html>

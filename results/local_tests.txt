@@ -1,0 +1,19 @@
+test_blending (test_core.ResearchTests.test_blending) ... ok
+test_context (test_core.ResearchTests.test_context) ... ok
+test_dpo_preferred_margin (test_core.ResearchTests.test_dpo_preferred_margin) ... ok
+test_dpo_reference_equality (test_core.ResearchTests.test_dpo_reference_equality) ... ok
+test_lora_has_gradient (test_core.ResearchTests.test_lora_has_gradient) ... ok
+test_lora_initial_identity (test_core.ResearchTests.test_lora_initial_identity) ... ok
+test_no_exact_prompt_leakage (test_core.ResearchTests.test_no_exact_prompt_leakage) ... ok
+test_reward_gradient_direction (test_core.ResearchTests.test_reward_gradient_direction) ... ok
+test_rl_gradient_direction (test_core.ResearchTests.test_rl_gradient_direction) ... ok
+test_consent_vote_and_export (test_feedback.TestFeedback.test_consent_vote_and_export) ... ok
+test_stable_assignment (test_feedback.TestFeedback.test_stable_assignment) ... ok
+test_consent_and_preference (test_interactions.InteractionTests.test_consent_and_preference) ... ok
+test_groups (test_interactions.InteractionTests.test_groups) ... ok
+test_insufficient_data (test_interactions.InteractionTests.test_insufficient_data) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.019s
+
+OK

@@ -1,0 +1,169 @@
+{
+  "seed": 31,
+  "torch": "2.6.0+cpu",
+  "transformers": "4.48.3",
+  "python": "3.12.16",
+  "device": "CPU",
+  "threads": 4,
+  "dataset": "Anthropic HH-RLHF helpful-base",
+  "train_sha256": "518a5bf288456fc9f3b7c980c54116fba0c52f274d3f4d344675d83e4058f6f4",
+  "test_sha256": "8be3fc1a13b27901631696f2be6f184c799f1baeaf145f53ac5db24960adc37b",
+  "model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "reward": {
+    "train_pairs": 128,
+    "val_pairs": 32,
+    "test_pairs": 64,
+    "best_validation_accuracy": 0.625,
+    "heldout_accuracy": 0.640625,
+    "history": [
+      {
+        "epoch": 1,
+        "validation_accuracy": 0.53125,
+        "training_loss": 0.6689101457595825
+      },
+      {
+        "epoch": 2,
+        "validation_accuracy": 0.5625,
+        "training_loss": 0.6447829008102417
+      },
+      {
+        "epoch": 3,
+        "validation_accuracy": 0.5,
+        "training_loss": 0.6192575097084045
+      },
+      {
+        "epoch": 4,
+        "validation_accuracy": 0.53125,
+        "training_loss": 0.5932826399803162
+      },
+      {
+        "epoch": 5,
+        "validation_accuracy": 0.5625,
+        "training_loss": 0.5647498965263367
+      },
+      {
+        "epoch": 6,
+        "validation_accuracy": 0.5625,
+        "training_loss": 0.5357218980789185
+      },
+      {
+        "epoch": 7,
+        "validation_accuracy": 0.625,
+        "training_loss": 0.5065373778343201
+      },
+      {
+        "epoch": 8,
+        "validation_accuracy": 0.59375,
+        "training_loss": 0.4775979220867157
+      },
+      {
+        "epoch": 9,
+        "validation_accuracy": 0.59375,
+        "training_loss": 0.44934913516044617
+      },
+      {
+        "epoch": 10,
+        "validation_accuracy": 0.59375,
+        "training_loss": 0.4218074083328247
+      },
+      {
+        "epoch": 11,
+        "validation_accuracy": 0.59375,
+        "training_loss": 0.39574161171913147
+      },
+      {
+        "epoch": 12,
+        "validation_accuracy": 0.59375,
+        "training_loss": 0.37000572681427
+      }
+    ],
+    "length_accuracy": 0.5390625,
+    "heldout_ci95": [
+      0.515625,
+      0.75
+    ],
+    "delta_vs_length_ci95": [
+      -0.0390625,
+      0.2421875
+    ]
+  },
+  "posttraining": {
+    "sft_steps": 12,
+    "dpo_steps": 10,
+    "stage_metrics": {
+      "base": {
+        "mean_normalized_margin": 0.0523675282796224,
+        "normalized_preference_accuracy": 0.5416666666666666
+      },
+      "sft": {
+        "mean_normalized_margin": 0.053318614761034645,
+        "normalized_preference_accuracy": 0.5416666666666666
+      },
+      "dpo": {
+        "mean_normalized_margin": 0.053672527273495994,
+        "normalized_preference_accuracy": 0.5416666666666666
+      },
+      "reward_rl": {
+        "mean_normalized_margin": 0.053609877824783325,
+        "normalized_preference_accuracy": 0.5416666666666666
+      }
+    },
+    "sft_loss": [
+      3.393232583999634,
+      1.4721922874450684,
+      3.306915521621704,
+      3.671640396118164,
+      3.4038660526275635,
+      3.2501890659332275,
+      2.817352533340454,
+      3.1728479862213135,
+      2.931180000305176,
+      3.176077127456665,
+      2.284975290298462,
+      2.8534929752349854
+    ],
+    "dpo_loss": [
+      0.6931471824645996,
+      0.693221926689148,
+      0.6911365985870361,
+      0.7030036449432373,
+      0.6970396041870117,
+      0.7025949954986572,
+      0.697593092918396,
+      0.6932776570320129,
+      0.7037342190742493,
+      0.6940799355506897
+    ],
+    "trainable_parameters": 61440,
+    "total_parameters": 134576448,
+    "rl_updates": [
+      {
+        "reward_mean": -0.036258846521377563,
+        "reward_std": 0.8712821006774902,
+        "sampled_log_ratio_mean": -0.00037288665771484375,
+        "loss": -8.21935749053955
+      },
+      {
+        "reward_mean": 1.0652391910552979,
+        "reward_std": 0.01584458351135254,
+        "sampled_log_ratio_mean": -0.0162506103515625,
+        "loss": 0.03634634613990784
+      },
+      {
+        "reward_mean": 0.8612863421440125,
+        "reward_std": 0.25025779008865356,
+        "sampled_log_ratio_mean": -0.004363059997558594,
+        "loss": -0.18556427955627441
+      },
+      {
+        "reward_mean": 0.1792868822813034,
+        "reward_std": 0.11841066181659698,
+        "sampled_log_ratio_mean": -0.012993812561035156,
+        "loss": 1.6207687854766846
+      }
+    ],
+    "rl_steps": 4
+  },
+  "eval_pairs_posttraining": 24,
+  "elapsed_seconds": 298.04362873599996
+}

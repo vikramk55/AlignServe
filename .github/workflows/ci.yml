@@ -1,0 +1,29 @@
+name: Quality checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install CPU dependencies
+        run: python setup_local.py --profile small --skip-model-download
+      - name: Scan installed dependencies
+        shell: bash
+        run: |
+          if [ "$RUNNER_OS" = Windows ]; then PY=.venv/Scripts/python.exe; else PY=.venv/bin/python; fi
+          "$PY" -m pip_audit --local
+          "$PY" -c "from importlib.metadata import version; from pathlib import Path; Path('torch-audit.txt').write_text('torch=='+version('torch').split('+')[0]+'\n')"
+          "$PY" -m pip_audit --no-deps --disable-pip -r torch-audit.txt

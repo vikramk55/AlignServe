@@ -1,0 +1,26 @@
+{
+  "blend_vs_small": {
+    "win": 1,
+    "loss": 2,
+    "tie": 3,
+    "descriptive_win_rate_with_half_ties": 0.4166666666666667
+  },
+  "blend_vs_large": {
+    "win": 4,
+    "loss": 0,
+    "tie": 2,
+    "descriptive_win_rate_with_half_ties": 0.8333333333333334
+  },
+  "adaptive_vs_small": {
+    "win": 0,
+    "loss": 0,
+    "tie": 6,
+    "descriptive_win_rate_with_half_ties": 0.5
+  },
+  "reject_vs_small": {
+    "win": 0,
+    "loss": 0,
+    "tie": 6,
+    "descriptive_win_rate_with_half_ties": 0.5
+  }
+}

@@ -1,0 +1,572 @@
+[
+  {
+    "strategy": "small",
+    "thread": 0,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Starting a new herb garden can be a rewarding experience. To",
+      "tokens": 12,
+      "seconds": 0.7064335679999658
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7064335679999658,
+    "policy_seconds": 0.8392154430000573,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.621724545955658,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?"
+  },
+  {
+    "strategy": "small",
+    "thread": 0,
+    "turn": 1,
+    "selected": {
+      "model": "135M",
+      "text": "Watering basil is crucial for its health and flavor. Here",
+      "tokens": 12,
+      "seconds": 0.7697085930000185
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7697085930000185,
+    "policy_seconds": 0.9285457210000914,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.9170182943344116,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?\n\nAssistant: Starting a new herb garden can be a rewarding experience. To\n\nHuman: How will I know when to water it?"
+  },
+  {
+    "strategy": "small",
+    "thread": 0,
+    "turn": 2,
+    "selected": {
+      "model": "135M",
+      "text": "Yellowing leaves can be a sign of pests or disease,",
+      "tokens": 12,
+      "seconds": 0.9265937510000413
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.9265937510000413,
+    "policy_seconds": 1.0997901550000506,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.8879714608192444,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?\n\nAssistant: Starting a new herb garden can be a rewarding experience. To\n\nHuman: How will I know when to water it?\n\nAssistant: Watering basil is crucial for its health and flavor. Here\n\nHuman: What can I do if the leaves turn yellow?"
+  },
+  {
+    "strategy": "small",
+    "thread": 1,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Planning a picnic with friends sounds like a great idea! To",
+      "tokens": 12,
+      "seconds": 0.6666852529999687
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.6666852529999687,
+    "policy_seconds": 0.797263634999922,
+    "sum_generated_tokens": 12,
+    "reward_score": 1.21958589553833,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?"
+  },
+  {
+    "strategy": "small",
+    "thread": 1,
+    "turn": 1,
+    "selected": {
+      "model": "135M",
+      "text": "To keep the setup simple, we can start by gathering some",
+      "tokens": 12,
+      "seconds": 0.7404226669999616
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7404226669999616,
+    "policy_seconds": 0.8958239219999768,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.6282730102539062,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?\n\nAssistant: Planning a picnic with friends sounds like a great idea! To\n\nHuman: How can we keep the setup simple?"
+  },
+  {
+    "strategy": "small",
+    "thread": 1,
+    "turn": 2,
+    "selected": {
+      "model": "135M",
+      "text": "Here are some fun activities you can enjoy during your picnic:",
+      "tokens": 12,
+      "seconds": 0.83998439100003
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.83998439100003,
+    "policy_seconds": 1.007989825999971,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.2681339979171753,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?\n\nAssistant: Planning a picnic with friends sounds like a great idea! To\n\nHuman: How can we keep the setup simple?\n\nAssistant: To keep the setup simple, we can start by gathering some\n\nHuman: Suggest one activity everyone can enjoy."
+  },
+  {
+    "strategy": "large",
+    "thread": 0,
+    "turn": 0,
+    "selected": {
+      "model": "360M",
+      "text": "Sure, I can help you with that. Here's a",
+      "tokens": 12,
+      "seconds": 1.3855574200000547
+    },
+    "candidate_models": [
+      "360M"
+    ],
+    "sum_generation_seconds": 1.3855574200000547,
+    "policy_seconds": 1.5122047950000024,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.056138888001441956,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?"
+  },
+  {
+    "strategy": "large",
+    "thread": 0,
+    "turn": 1,
+    "selected": {
+      "model": "360M",
+      "text": "To know when to water your basil, you can check the",
+      "tokens": 12,
+      "seconds": 1.486993310999992
+    },
+    "candidate_models": [
+      "360M"
+    ],
+    "sum_generation_seconds": 1.486993310999992,
+    "policy_seconds": 1.6448320869999407,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.20243854820728302,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?\n\nAssistant: Sure, I can help you with that. Here's a\n\nHuman: How will I know when to water it?"
+  },
+  {
+    "strategy": "large",
+    "thread": 0,
+    "turn": 2,
+    "selected": {
+      "model": "360M",
+      "text": "If the leaves on your basil start to turn yellow, it",
+      "tokens": 12,
+      "seconds": 1.618125741999961
+    },
+    "candidate_models": [
+      "360M"
+    ],
+    "sum_generation_seconds": 1.618125741999961,
+    "policy_seconds": 1.7927530019999267,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.6342102885246277,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?\n\nAssistant: Sure, I can help you with that. Here's a\n\nHuman: How will I know when to water it?\n\nAssistant: To know when to water your basil, you can check the\n\nHuman: What can I do if the leaves turn yellow?"
+  },
+  {
+    "strategy": "large",
+    "thread": 1,
+    "turn": 0,
+    "selected": {
+      "model": "360M",
+      "text": "Sure, I can help you with that! Here's a",
+      "tokens": 12,
+      "seconds": 1.3792880240000613
+    },
+    "candidate_models": [
+      "360M"
+    ],
+    "sum_generation_seconds": 1.3792880240000613,
+    "policy_seconds": 1.5218869969999105,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.42254459857940674,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?"
+  },
+  {
+    "strategy": "large",
+    "thread": 1,
+    "turn": 1,
+    "selected": {
+      "model": "360M",
+      "text": "To keep the setup simple, you can prepare the following:",
+      "tokens": 12,
+      "seconds": 1.5106215140000359
+    },
+    "candidate_models": [
+      "360M"
+    ],
+    "sum_generation_seconds": 1.5106215140000359,
+    "policy_seconds": 1.757667362999996,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.5627530813217163,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?\n\nAssistant: Sure, I can help you with that! Here's a\n\nHuman: How can we keep the setup simple?"
+  },
+  {
+    "strategy": "large",
+    "thread": 1,
+    "turn": 2,
+    "selected": {
+      "model": "360M",
+      "text": "One activity that everyone can enjoy is a picnic-themed scav",
+      "tokens": 12,
+      "seconds": 1.5880009309998968
+    },
+    "candidate_models": [
+      "360M"
+    ],
+    "sum_generation_seconds": 1.5880009309998968,
+    "policy_seconds": 1.7577445140000236,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.413499116897583,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?\n\nAssistant: Sure, I can help you with that! Here's a\n\nHuman: How can we keep the setup simple?\n\nAssistant: To keep the setup simple, you can prepare the following:\n\nHuman: Suggest one activity everyone can enjoy."
+  },
+  {
+    "strategy": "blend",
+    "thread": 0,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Starting a new herb garden can be a rewarding experience. To",
+      "tokens": 12,
+      "seconds": 0.6766193969999676
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.6766193969999676,
+    "policy_seconds": 0.8052979579999828,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.621724545955658,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?"
+  },
+  {
+    "strategy": "blend",
+    "thread": 0,
+    "turn": 1,
+    "selected": {
+      "model": "360M",
+      "text": "To determine when to water your basil, you can check the",
+      "tokens": 12,
+      "seconds": 1.471028068999999
+    },
+    "candidate_models": [
+      "360M"
+    ],
+    "sum_generation_seconds": 1.471028068999999,
+    "policy_seconds": 1.6438502580000431,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.149980828166008,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?\n\nAssistant: Starting a new herb garden can be a rewarding experience. To\n\nHuman: How will I know when to water it?"
+  },
+  {
+    "strategy": "blend",
+    "thread": 0,
+    "turn": 2,
+    "selected": {
+      "model": "135M",
+      "text": "If the leaves turn yellow, it can be a sign of",
+      "tokens": 12,
+      "seconds": 0.7573074849999557
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7573074849999557,
+    "policy_seconds": 0.9223808450000206,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.48261046409606934,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?\n\nAssistant: Starting a new herb garden can be a rewarding experience. To\n\nHuman: How will I know when to water it?\n\nAssistant: To determine when to water your basil, you can check the\n\nHuman: What can I do if the leaves turn yellow?"
+  },
+  {
+    "strategy": "blend",
+    "thread": 1,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Planning a picnic with friends sounds like a great idea! To",
+      "tokens": 12,
+      "seconds": 0.666633327999989
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.666633327999989,
+    "policy_seconds": 0.7997466640000539,
+    "sum_generated_tokens": 12,
+    "reward_score": 1.21958589553833,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?"
+  },
+  {
+    "strategy": "blend",
+    "thread": 1,
+    "turn": 1,
+    "selected": {
+      "model": "360M",
+      "text": "Keeping the setup simple is a great way to make your picnic",
+      "tokens": 12,
+      "seconds": 1.4954125179999664
+    },
+    "candidate_models": [
+      "360M"
+    ],
+    "sum_generation_seconds": 1.4954125179999664,
+    "policy_seconds": 1.6627701789999492,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.9139592051506042,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?\n\nAssistant: Planning a picnic with friends sounds like a great idea! To\n\nHuman: How can we keep the setup simple?"
+  },
+  {
+    "strategy": "blend",
+    "thread": 1,
+    "turn": 2,
+    "selected": {
+      "model": "135M",
+      "text": "Here are some activities you can enjoy during your picnic:",
+      "tokens": 12,
+      "seconds": 0.802116361000003
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.802116361000003,
+    "policy_seconds": 0.9595058419999987,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.35926496982574463,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?\n\nAssistant: Planning a picnic with friends sounds like a great idea! To\n\nHuman: How can we keep the setup simple?\n\nAssistant: Keeping the setup simple is a great way to make your picnic\n\nHuman: Suggest one activity everyone can enjoy."
+  },
+  {
+    "strategy": "adaptive",
+    "thread": 0,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Starting a new herb garden can be a rewarding experience. To",
+      "tokens": 12,
+      "seconds": 0.6746544119999953
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.6746544119999953,
+    "policy_seconds": 0.9255509899999197,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.621724545955658,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?"
+  },
+  {
+    "strategy": "adaptive",
+    "thread": 0,
+    "turn": 1,
+    "selected": {
+      "model": "135M",
+      "text": "Watering basil is crucial for its health and flavor. Here",
+      "tokens": 12,
+      "seconds": 0.7070455199999515
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7070455199999515,
+    "policy_seconds": 1.0255086010000696,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.9170182943344116,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?\n\nAssistant: Starting a new herb garden can be a rewarding experience. To\n\nHuman: How will I know when to water it?"
+  },
+  {
+    "strategy": "adaptive",
+    "thread": 0,
+    "turn": 2,
+    "selected": {
+      "model": "135M",
+      "text": "Yellowing leaves can be a sign of pests or disease,",
+      "tokens": 12,
+      "seconds": 0.7501444700000093
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7501444700000093,
+    "policy_seconds": 1.0734879740000451,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.8879714608192444,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?\n\nAssistant: Starting a new herb garden can be a rewarding experience. To\n\nHuman: How will I know when to water it?\n\nAssistant: Watering basil is crucial for its health and flavor. Here\n\nHuman: What can I do if the leaves turn yellow?"
+  },
+  {
+    "strategy": "adaptive",
+    "thread": 1,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Planning a picnic with friends sounds like a great idea! To",
+      "tokens": 12,
+      "seconds": 0.6886081149999654
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.6886081149999654,
+    "policy_seconds": 0.9412259729999732,
+    "sum_generated_tokens": 12,
+    "reward_score": 1.21958589553833,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?"
+  },
+  {
+    "strategy": "adaptive",
+    "thread": 1,
+    "turn": 1,
+    "selected": {
+      "model": "135M",
+      "text": "To keep the setup simple, we can start by gathering some",
+      "tokens": 12,
+      "seconds": 0.7198781200000894
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7198781200000894,
+    "policy_seconds": 1.0793300600000748,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.6282730102539062,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?\n\nAssistant: Planning a picnic with friends sounds like a great idea! To\n\nHuman: How can we keep the setup simple?"
+  },
+  {
+    "strategy": "adaptive",
+    "thread": 1,
+    "turn": 2,
+    "selected": {
+      "model": "135M",
+      "text": "Here are some fun activities you can enjoy during your picnic:",
+      "tokens": 12,
+      "seconds": 0.7509593080000059
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7509593080000059,
+    "policy_seconds": 1.0784097680000286,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.2681339979171753,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?\n\nAssistant: Planning a picnic with friends sounds like a great idea! To\n\nHuman: How can we keep the setup simple?\n\nAssistant: To keep the setup simple, we can start by gathering some\n\nHuman: Suggest one activity everyone can enjoy."
+  },
+  {
+    "strategy": "reject",
+    "thread": 0,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Starting a new herb garden can be a rewarding experience. To",
+      "tokens": 12,
+      "seconds": 0.7427361649999966
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7427361649999966,
+    "policy_seconds": 1.0025161979999666,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.621724545955658,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?"
+  },
+  {
+    "strategy": "reject",
+    "thread": 0,
+    "turn": 1,
+    "selected": {
+      "model": "135M",
+      "text": "Watering basil is crucial for its health and flavor. Here",
+      "tokens": 12,
+      "seconds": 0.7021681730000182
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7021681730000182,
+    "policy_seconds": 1.0383529750000662,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.9170182943344116,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?\n\nAssistant: Starting a new herb garden can be a rewarding experience. To\n\nHuman: How will I know when to water it?"
+  },
+  {
+    "strategy": "reject",
+    "thread": 0,
+    "turn": 2,
+    "selected": {
+      "model": "135M",
+      "text": "Yellowing leaves can be a sign of pests or disease,",
+      "tokens": 12,
+      "seconds": 0.7844425580000234
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7844425580000234,
+    "policy_seconds": 1.107870774999924,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.8879714608192444,
+    "prompt": "\n\nHuman: I want to grow basil on my windowsill. How do I start?\n\nAssistant: Starting a new herb garden can be a rewarding experience. To\n\nHuman: How will I know when to water it?\n\nAssistant: Watering basil is crucial for its health and flavor. Here\n\nHuman: What can I do if the leaves turn yellow?"
+  },
+  {
+    "strategy": "reject",
+    "thread": 1,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Planning a picnic with friends sounds like a great idea! To",
+      "tokens": 12,
+      "seconds": 0.6755371699999841
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.6755371699999841,
+    "policy_seconds": 0.9223334560000467,
+    "sum_generated_tokens": 12,
+    "reward_score": 1.21958589553833,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?"
+  },
+  {
+    "strategy": "reject",
+    "thread": 1,
+    "turn": 1,
+    "selected": {
+      "model": "135M",
+      "text": "To keep the setup simple, we can start by gathering some",
+      "tokens": 12,
+      "seconds": 0.7350683290000006
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.7350683290000006,
+    "policy_seconds": 1.0472552259999475,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.6282730102539062,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?\n\nAssistant: Planning a picnic with friends sounds like a great idea! To\n\nHuman: How can we keep the setup simple?"
+  },
+  {
+    "strategy": "reject",
+    "thread": 1,
+    "turn": 2,
+    "selected": {
+      "model": "135M",
+      "text": "Here are some fun activities you can enjoy during your picnic:",
+      "tokens": 12,
+      "seconds": 0.8356248659999892
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.8356248659999892,
+    "policy_seconds": 1.2263807500000894,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.2681339979171753,
+    "prompt": "\n\nHuman: I'm planning a small weekend picnic with friends. What should I prepare?\n\nAssistant: Planning a picnic with friends sounds like a great idea! To\n\nHuman: How can we keep the setup simple?\n\nAssistant: To keep the setup simple, we can start by gathering some\n\nHuman: Suggest one activity everyone can enjoy."
+  }
+]

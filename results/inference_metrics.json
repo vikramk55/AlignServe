@@ -1,0 +1,61 @@
+{
+  "device": "CPU",
+  "hardware": "",
+  "threads": 4,
+  "scope": "Serial warmed generation; excludes loading; one-token call is TTFT proxy.",
+  "measurements": {
+    "sdpa_cache": {
+      "prompt_tokens": 109,
+      "output_tokens": 12,
+      "median_generation_seconds": 2.5216737730000887,
+      "median_throughput_tps": 4.758744024895554,
+      "one_token_call_median_seconds": 0.5255038619999368,
+      "generation_seconds": [
+        2.5216737730000887,
+        2.5670120720000114,
+        2.3269523740000295
+      ]
+    },
+    "sdpa_no_cache": {
+      "prompt_tokens": 109,
+      "output_tokens": 12,
+      "median_generation_seconds": 7.229317364000053,
+      "median_throughput_tps": 1.6599077611057154,
+      "one_token_call_median_seconds": 0.5912175450000632,
+      "generation_seconds": [
+        6.506274798999925,
+        7.229317364000053,
+        8.234364086000028
+      ]
+    },
+    "eager_cache": {
+      "prompt_tokens": 109,
+      "output_tokens": 12,
+      "median_generation_seconds": 2.41685118099997,
+      "median_throughput_tps": 4.965138149315015,
+      "one_token_call_median_seconds": 0.4357259890000478,
+      "generation_seconds": [
+        2.5722152229999438,
+        2.41685118099997,
+        1.0766268439999749
+      ]
+    },
+    "int8_cache": {
+      "prompt_tokens": 109,
+      "output_tokens": 12,
+      "median_generation_seconds": 0.5952779589999864,
+      "median_throughput_tps": 20.158649952635447,
+      "one_token_call_median_seconds": 0.13583528000003753,
+      "generation_seconds": [
+        0.5870245070000237,
+        0.5952779589999864,
+        0.6074164240000073
+      ]
+    }
+  },
+  "cache_token_match": true,
+  "base_fp32_serialized_bytes": 538166610,
+  "eager_token_match": true,
+  "int8_serialized_bytes": 248137156,
+  "int8_token_match_fraction": 0.0
+}

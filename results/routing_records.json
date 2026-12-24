@@ -1,0 +1,236 @@
+[
+  {
+    "strategy": "small",
+    "thread": 0,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Choosing a low-maintenance indoor hobby can be a great way",
+      "tokens": 12,
+      "seconds": 1.7802763659999528
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 1.7802763659999528,
+    "policy_seconds": 2.064545487000032,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.266950786113739,
+    "prompt": "\n\nHuman: Help me choose a low-maintenance indoor hobby."
+  },
+  {
+    "strategy": "small",
+    "thread": 0,
+    "turn": 1,
+    "selected": {
+      "model": "135M",
+      "text": "A small first step to consider is to start with a low",
+      "tokens": 12,
+      "seconds": 1.592635423000047
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 1.592635423000047,
+    "policy_seconds": 1.9450932919999104,
+    "sum_generated_tokens": 12,
+    "reward_score": -0.05601273477077484,
+    "prompt": "\n\nHuman: Help me choose a low-maintenance indoor hobby.\n\nAssistant: Choosing a low-maintenance indoor hobby can be a great way\n\nHuman: Suggest a small first step."
+  },
+  {
+    "strategy": "small",
+    "thread": 1,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Planning a short nature walk can be a fun and rewarding experience",
+      "tokens": 12,
+      "seconds": 1.5025964789999762
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 1.5025964789999762,
+    "policy_seconds": 1.7331397309999375,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.5725859999656677,
+    "prompt": "\n\nHuman: How should I plan a short nature walk?"
+  },
+  {
+    "strategy": "small",
+    "thread": 1,
+    "turn": 1,
+    "selected": {
+      "model": "135M",
+      "text": "To plan a short nature walk, you'll need to consider",
+      "tokens": 12,
+      "seconds": 1.6050007060000553
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 1.6050007060000553,
+    "policy_seconds": 1.9186847329999637,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.23553155362606049,
+    "prompt": "\n\nHuman: How should I plan a short nature walk?\n\nAssistant: Planning a short nature walk can be a fun and rewarding experience\n\nHuman: What should I take with me?"
+  },
+  {
+    "strategy": "adaptive",
+    "thread": 0,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Choosing a low-maintenance indoor hobby can be a great way",
+      "tokens": 12,
+      "seconds": 1.6493719539998892
+    },
+    "candidate_models": [
+      "135M",
+      "360M"
+    ],
+    "sum_generation_seconds": 5.530714238999963,
+    "policy_seconds": 6.471197841000048,
+    "sum_generated_tokens": 24,
+    "reward_score": 0.26695072650909424,
+    "prompt": "\n\nHuman: Help me choose a low-maintenance indoor hobby."
+  },
+  {
+    "strategy": "adaptive",
+    "thread": 0,
+    "turn": 1,
+    "selected": {
+      "model": "135M",
+      "text": "A small first step to consider is to start with a low",
+      "tokens": 12,
+      "seconds": 1.6858980340000471
+    },
+    "candidate_models": [
+      "135M",
+      "360M"
+    ],
+    "sum_generation_seconds": 5.047719205000021,
+    "policy_seconds": 5.966438059999973,
+    "sum_generated_tokens": 24,
+    "reward_score": -0.05601276457309723,
+    "prompt": "\n\nHuman: Help me choose a low-maintenance indoor hobby.\n\nAssistant: Choosing a low-maintenance indoor hobby can be a great way\n\nHuman: Suggest a small first step."
+  },
+  {
+    "strategy": "adaptive",
+    "thread": 1,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Planning a short nature walk can be a fun and rewarding experience",
+      "tokens": 12,
+      "seconds": 1.6447763490000398
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 1.6447763490000398,
+    "policy_seconds": 2.1877429589999338,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.5725859999656677,
+    "prompt": "\n\nHuman: How should I plan a short nature walk?"
+  },
+  {
+    "strategy": "adaptive",
+    "thread": 1,
+    "turn": 1,
+    "selected": {
+      "model": "360M",
+      "text": "You should bring a camera to capture the beauty of nature,",
+      "tokens": 12,
+      "seconds": 3.377474664999909
+    },
+    "candidate_models": [
+      "135M",
+      "360M"
+    ],
+    "sum_generation_seconds": 5.092053190999877,
+    "policy_seconds": 6.093565652000052,
+    "sum_generated_tokens": 24,
+    "reward_score": 0.34792304039001465,
+    "prompt": "\n\nHuman: How should I plan a short nature walk?\n\nAssistant: Planning a short nature walk can be a fun and rewarding experience\n\nHuman: What should I take with me?"
+  },
+  {
+    "strategy": "reject",
+    "thread": 0,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Choosing a low-maintenance indoor hobby can be a great way",
+      "tokens": 12,
+      "seconds": 1.4983467199999723
+    },
+    "candidate_models": [
+      "135M",
+      "135M_sample"
+    ],
+    "sum_generation_seconds": 2.6711205560000053,
+    "policy_seconds": 3.119428692999918,
+    "sum_generated_tokens": 24,
+    "reward_score": 0.26695072650909424,
+    "prompt": "\n\nHuman: Help me choose a low-maintenance indoor hobby."
+  },
+  {
+    "strategy": "reject",
+    "thread": 0,
+    "turn": 1,
+    "selected": {
+      "model": "135M_sample",
+      "text": "The low-maintenance project for a beginner could be launching an",
+      "tokens": 12,
+      "seconds": 0.7132634500001132
+    },
+    "candidate_models": [
+      "135M",
+      "135M_sample"
+    ],
+    "sum_generation_seconds": 1.4392791900002067,
+    "policy_seconds": 1.8321287669998583,
+    "sum_generated_tokens": 24,
+    "reward_score": 0.10669392347335815,
+    "prompt": "\n\nHuman: Help me choose a low-maintenance indoor hobby.\n\nAssistant: Choosing a low-maintenance indoor hobby can be a great way\n\nHuman: Suggest a small first step."
+  },
+  {
+    "strategy": "reject",
+    "thread": 1,
+    "turn": 0,
+    "selected": {
+      "model": "135M",
+      "text": "Planning a short nature walk can be a fun and rewarding experience",
+      "tokens": 12,
+      "seconds": 0.6658288739999989
+    },
+    "candidate_models": [
+      "135M"
+    ],
+    "sum_generation_seconds": 0.6658288739999989,
+    "policy_seconds": 0.9087471400000595,
+    "sum_generated_tokens": 12,
+    "reward_score": 0.5725859999656677,
+    "prompt": "\n\nHuman: How should I plan a short nature walk?"
+  },
+  {
+    "strategy": "reject",
+    "thread": 1,
+    "turn": 1,
+    "selected": {
+      "model": "135M_sample",
+      "text": "Take your time and enjoy the process of planning a nature walk",
+      "tokens": 12,
+      "seconds": 0.7147918770001525
+    },
+    "candidate_models": [
+      "135M",
+      "135M_sample"
+    ],
+    "sum_generation_seconds": 1.4155862880002132,
+    "policy_seconds": 1.8089875910000046,
+    "sum_generated_tokens": 24,
+    "reward_score": 0.4230278730392456,
+    "prompt": "\n\nHuman: How should I plan a short nature walk?\n\nAssistant: Planning a short nature walk can be a fun and rewarding experience\n\nHuman: What should I take with me?"
+  }
+]

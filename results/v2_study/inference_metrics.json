@@ -1,0 +1,64 @@
+{
+  "device": "CPU",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1",
+  "python": "3.12.10",
+  "hardware": "Intel64 Family 6 Model 78 Stepping 3, GenuineIntel",
+  "threads": 4,
+  "scope": "Serial warmed generation; excludes loading; one-token call is TTFT proxy.",
+  "measurements": {
+    "sdpa_cache": {
+      "prompt_tokens": 109,
+      "output_tokens": 12,
+      "median_generation_seconds": 1.7478924000170082,
+      "median_throughput_tps": 6.865411165975224,
+      "one_token_call_median_seconds": 0.4749918000306934,
+      "generation_seconds": [
+        1.510247900034301,
+        1.7841686000465415,
+        1.7478924000170082
+      ]
+    },
+    "sdpa_no_cache": {
+      "prompt_tokens": 109,
+      "output_tokens": 12,
+      "median_generation_seconds": 3.6168372000101954,
+      "median_throughput_tps": 3.3178159083207213,
+      "one_token_call_median_seconds": 0.2928146000485867,
+      "generation_seconds": [
+        3.710289799957536,
+        3.6139678000472486,
+        3.6168372000101954
+      ]
+    },
+    "eager_cache": {
+      "prompt_tokens": 109,
+      "output_tokens": 12,
+      "median_generation_seconds": 1.2299666000180878,
+      "median_throughput_tps": 9.756362489699743,
+      "one_token_call_median_seconds": 0.31088940001791343,
+      "generation_seconds": [
+        1.2299666000180878,
+        1.2251831999747083,
+        1.2377541000023484
+      ]
+    },
+    "int8_cache": {
+      "prompt_tokens": 109,
+      "output_tokens": 12,
+      "median_generation_seconds": 1.2605778999859467,
+      "median_throughput_tps": 9.519443423634334,
+      "one_token_call_median_seconds": 0.35117099998751655,
+      "generation_seconds": [
+        1.3292201000149362,
+        1.122404900030233,
+        1.2605778999859467
+      ]
+    }
+  },
+  "cache_token_match": true,
+  "base_fp32_serialized_bytes": 538167007,
+  "eager_token_match": true,
+  "int8_serialized_bytes": 248137617,
+  "int8_token_match_fraction": 0.0
+}

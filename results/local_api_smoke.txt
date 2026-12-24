@@ -1,0 +1,4 @@
+fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+Small profile: real generation, rejection, no-consent comparison, retry vote and duplicate protection passed.
+Full profile: real turn-level blending and forced adaptive escalation passed.

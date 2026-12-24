@@ -1,0 +1,32 @@
+{
+  "protocol": "fixed epoch budget; exact normalized prompt group isolation",
+  "source_counts": {
+    "public_preference_replay": 16
+  },
+  "pair_counts": [
+    10,
+    3,
+    3
+  ],
+  "group_counts": [
+    10,
+    3,
+    3
+  ],
+  "seed": 73,
+  "epochs": 6,
+  "train_loss": [
+    0.5874767899513245,
+    0.5713000297546387,
+    0.5553935766220093,
+    0.5401872396469116,
+    0.5254916548728943,
+    0.5113025903701782
+  ],
+  "baseline_validation_accuracy": 0.3333333432674408,
+  "candidate_validation_accuracy": 0.3333333432674408,
+  "baseline_test_accuracy": 0.6666666865348816,
+  "candidate_test_accuracy": 0.6666666865348816,
+  "warning": "Small local feedback sample; no user-engagement or generalization claim. Repeated retraining exposes the holdout; collect fresh groups for a new study.",
+  "study": "Public human preference replay; not collected interaction telemetry, not live users."
+}
