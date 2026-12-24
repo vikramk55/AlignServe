@@ -51,7 +51,7 @@ requests==2.34.2
 rich==15.0.0
 ruff==0.11.13
 safetensors==0.8.0
-setuptools==84.1.0
+setuptools==84.2.1
 shellingham==1.5.4
 sortedcontainers==2.4.0
 starlette==1.11.2
