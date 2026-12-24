@@ -10,7 +10,7 @@ click==8.5.1
 cyclonedx-python-lib==11.14.0
 defusedxml==0.7.1
 fastapi==0.168.4
-filelock==4.6.1
+filelock==4.7.0
 fsspec==2026.9.0
 h11==0.16.0
 hf-xet==1.8.2
