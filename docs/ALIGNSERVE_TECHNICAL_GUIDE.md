@@ -1428,7 +1428,7 @@ sequenceDiagram
     Browser->>API: POST /turn
     API->>API: Validate request contract
     API->>Service: turn(request)
-    Service->>Service: Acquire lock; construct history
+    Service->>Service: Acquire lock and construct history
     Service->>Runtime: conversation(request, prompt, turns)
     Runtime->>Policy: respond(models, head, strategy, threshold)
     Policy->>Policy: Generate, score, optionally generate, select
