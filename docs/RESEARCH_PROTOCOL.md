@@ -28,7 +28,9 @@ Let d = r_w − r_l. The derivatives are dL/dr_w = σ(d) − 1 and dL/dr_l = 1 �
 
 For SFT, mask prompt and padding tokens:
 
-$$\mathcal L_{SFT}=-\frac{1}{T}\sum_{t=1}^{T}\log\pi_\theta(y_t\mid x,y_{<t})$$
+$$
+\mathcal{L}_{SFT}=-\frac{1}{T}\sum_{t=1}^{T}\log\pi_\theta(y_t\mid x,y_{1:t-1})
+$$
 
 LoRA updates only selected attention query and value projections in the last four blocks:
 
@@ -50,7 +52,9 @@ Approximate the score-function derivative with sampled reward-minus-log-ratio ad
 
 Attention:
 
-$$A=\operatorname{softmax}(QK^\top/\sqrt{d_k})V$$
+$$
+A=\mathrm{softmax}(QK^\top/\sqrt{d_k})V
+$$
 
 KV caching stores past keys and values so single-token autoregressive decoding avoids recomputation of past key/value projections and the prefix's hidden states. Approximate KV bytes for batch size B, layers L, sequence length T, grouped-query heads Hkv, head dimension d, scalar size b: 2 B L T Hkv d b. The memory cost grows with context length; it is not free.
 
